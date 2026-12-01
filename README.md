@@ -2,7 +2,8 @@
 
 <p align="center"><a href="https://discord.gg/QS6vHz45xA"><img src="https://img.shields.io/badge/Discord-join%20the%20server-5865F2?logo=discord&logoColor=white" alt="Discord"></a></p>
 
-<p align="center"><a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a></p>
+<p align="center"><a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="28"></picture></a>
+<a href="https://quiverlauncher.com/apps/bloodborne-bloodborne-mac-2"><img alt="Get it on Quiver" src="https://img.shields.io/badge/Get%20it%20on-Quiver-6E56CF?style=for-the-badge" height="28"></a></p>
 
 <p align="center">
   <strong>Bloodborne on Apple Silicon, on the way to truly native.</strong><br>
