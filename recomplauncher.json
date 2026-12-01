@@ -17,7 +17,7 @@
   ],
   "start": {
     "program": ["Bloodborne.app", "Bloodborne.app/Contents/MacOS/bloodborne-launcher"],
-    "args": ["--play", "--game={input:game}"]
+    "args": ["--game={input:game}"]
   },
   "saves": ["{data}/user/savedata"],
   "folders": {

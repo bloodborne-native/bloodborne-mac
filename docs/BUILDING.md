@@ -55,7 +55,8 @@ moved or deleted. Merged branches are deleted.
   `bbport_overlay.cpp` (the settings menu, keyboard, FPS counter, banners and trophy notices).
 - **Versions:** the app and the launcher, and a release's tag (`packaging/version.sh`, below).
 - **RecompLauncher:** `recomplauncher.json` (shipped in the release's `-macos-arm64.zip`, beside the
-  app) starts the launcher with `--play --game=<folder>`; under RecompLauncher (`RECOMPLAUNCHER=1`)
+  app) opens the launcher with `--game=<folder>`, the copy picked in its Easy Setup; settings and Play
+  stay in the launcher. Under RecompLauncher (`RECOMPLAUNCHER=1`)
   the launcher keeps its data in `RECOMPLAUNCHER_DATA` and checks for no updates of its own. Its
   `saves` and `folders` paths follow the launcher's data layout (`user/savedata`, `logs`).
 
