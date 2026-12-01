@@ -7,6 +7,8 @@
 #   Contents/Frameworks/        libbbgpu, MoltenVK, Vulkan loader, SDL3, FFmpeg
 #   Contents/Resources/game/    run.sh, scripts/, patches/, share/vulkan/icd.d/
 #   Contents/Resources/python/  standalone Python 3
+# Beside the DMG, dist/bloodborne_mac-<version>-macos-<arch>.zip: the app and recomplauncher.json, for
+# RecompLauncher.
 # The game's half of that layout is runtime/CMakeLists.txt's install rules (`cmake --install`), which
 # also rewrites the libraries' references to @rpath; this script adds the launcher, signs everything
 # ad hoc (no Developer ID: macOS asks the user to allow the app once) and builds the DMG.
@@ -115,3 +117,12 @@ https://github.com/bloodborne-native/bloodborne-mac
 EOF
 hdiutil create -quiet -volname "Bloodborne" -srcfolder "$work" -ov -format UDZO "dist/$name.dmg"
 ls -lh "dist/$name.dmg"
+
+# RecompLauncher (https://recomplauncher.com) installs and updates the app from this zip: the app and
+# recomplauncher.json at the top, the system and the processor in the name. -y keeps the app's links
+# (its frameworks' Versions/Current) as links.
+zip_name=bloodborne_mac-$version-macos-$arch.zip
+rm -f -- "dist/$zip_name"
+cp recomplauncher.json "$work/"
+(cd "$work" && zip -qry -X "../$zip_name" Bloodborne.app recomplauncher.json)
+ls -lh "dist/$zip_name"

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "bloodborne-mac",
+  "repo": "bloodborne-native/bloodborne-mac",
+  "inputs": [
+    {
+      "id": "game",
+      "label": "Your decrypted Bloodborne dump: the game folder with the 1.09 update merged in (eboot.bin, sce_sys and dvdroot_ps4).",
+      "role": "game",
+      "formats": [{ "type": "folder" }],
+      "check": {
+        "file": "eboot.bin",
+        "ids": ["CUSA03173", "CUSA03023", "CUSA00207", "CUSA00900"]
+      }
+    }
+  ],
+  "start": {
+    "program": ["Bloodborne.app", "Bloodborne.app/Contents/MacOS/bloodborne-launcher"],
+    "args": ["--play", "--game={input:game}"]
+  },
+  "saves": ["{data}/user/savedata"],
+  "folders": {
+    "saves": [{ "path": "{data}/user/savedata" }],
+    "logs": [{ "path": "{data}/logs" }]
+  },
+  "system": {
+    "macos": { "version": "15.0" }
+  }
+}

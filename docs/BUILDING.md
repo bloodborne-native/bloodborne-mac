@@ -20,7 +20,7 @@
 git clone --recursive https://github.com/bloodborne-native/bloodborne-mac.git
 cd bloodborne-mac
 bash runtime/build.sh                 # the game; the first run builds runtime/deps/ (about an hour)
-bash packaging/macos.sh               # Bloodborne.app and its DMG in dist/
+bash packaging/macos.sh               # Bloodborne.app, its DMG and the RecompLauncher zip in dist/
 cd launcher && npm run tauri dev      # the launcher against runtime/ (npm run dev: browser preview)
 ```
 
@@ -54,6 +54,10 @@ moved or deleted. Merged branches are deleted.
 - **Colours:** the launcher's `src/index.css` tokens and the overlay's `Theme` in
   `bbport_overlay.cpp` (the settings menu, keyboard, FPS counter, banners and trophy notices).
 - **Versions:** the app and the launcher, and a release's tag (`packaging/version.sh`, below).
+- **RecompLauncher:** `recomplauncher.json` (shipped in the release's `-macos-arm64.zip`, beside the
+  app) starts the launcher with `--play --game=<folder>`; under RecompLauncher (`RECOMPLAUNCHER=1`)
+  the launcher keeps its data in `RECOMPLAUNCHER_DATA` and checks for no updates of its own. Its
+  `saves` and `folders` paths follow the launcher's data layout (`user/savedata`, `logs`).
 
 ## Tests
 
@@ -107,9 +111,9 @@ update checks compare correctly.
 5. `git tag -a vX.Y.Z -m "..."` (a release candidate: `vX.Y.Z-rc.N`, published as a GitHub
    pre-release: release builds' update check skips it, candidate builds are told about it; its
    notes say it is a candidate and what feedback is wanted) and push the tag: `.github/workflows/macos.yml` builds the DMG and
-   publishes the release with the notes, then posts it to the Discord server's `#releases`
+   the RecompLauncher zip and publishes the release with the notes, then posts it to the Discord server's `#releases`
    (`packaging/discord_release.py`: the notes' summary, "What's new" list and known issues;
-   the `DISCORD_RELEASES_WEBHOOK` secret). Check the run (`gh run list`), the release's asset and
+   the `DISCORD_RELEASES_WEBHOOK` secret). Check the run (`gh run list`), the release's assets and
    the post. `DRY_RUN=1 python3 packaging/discord_release.py vX.Y.Z` shows the post beforehand;
    `gh workflow run discord-release.yml -f tag=vX.Y.Z` posts it again from main's notes.
 

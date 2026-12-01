@@ -161,6 +161,9 @@ jobs:
           bash packaging/macos.sh
           dmg=$(ls dist/bloodborne_mac-*.dmg)
           echo "PACKAGE=$dmg" >> "$GITHUB_ENV"
+          # The app and recomplauncher.json, for RecompLauncher (packaging/macos.sh).
+          zip=$(ls dist/bloodborne_mac-*-macos-*.zip)
+          echo "PACKAGE_ZIP=$zip" >> "$GITHUB_ENV"
           # The app promises a minimum macOS: it has to be the one the binaries carry, whatever SDK
           # the runner happened to have.
           app=$(ls -d dist/bloodborne_mac-*/Bloodborne.app)
@@ -174,7 +177,9 @@ jobs:
       - uses: actions/upload-artifact@b4b15b8c7c6ac21ea08fcf65892d2ee8f75cf882 # v4.4.3
         with:
           name: bloodborne_mac-arm64
-          path: ${{ env.PACKAGE }}
+          path: |
+            ${{ env.PACKAGE }}
+            ${{ env.PACKAGE_ZIP }}
           if-no-files-found: error
 
       - name: Release
@@ -197,7 +202,7 @@ jobs:
           EOF
           fi
           prerelease=(); [[ $GITHUB_REF_NAME == *-* ]] && prerelease=(--prerelease)
-          gh release create "$GITHUB_REF_NAME" "$PACKAGE" --title "bloodborne-mac $GITHUB_REF_NAME" \
+          gh release create "$GITHUB_REF_NAME" "$PACKAGE" "$PACKAGE_ZIP" --title "bloodborne-mac $GITHUB_REF_NAME" \
             --notes-file "$notes" "${prerelease[@]}"
 
       # The release in the Discord server's #releases channel, from its notes (not the generic ones).

@@ -2,6 +2,8 @@
 
 <p align="center"><a href="https://discord.gg/QS6vHz45xA"><img src="https://img.shields.io/badge/Discord-join%20the%20server-5865F2?logo=discord&logoColor=white" alt="Discord"></a></p>
 
+<p align="center"><a href="https://recomplauncher.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://recomplauncher.com/assets/press/launcher/badge-light.svg"><img alt="Get it on RecompLauncher" src="https://recomplauncher.com/assets/press/launcher/badge-dark.svg" height="48"></picture></a></p>
+
 <p align="center">
   <strong>Bloodborne on Apple Silicon, on the way to truly native.</strong><br>
   A macOS port of the PS4 game, with a launcher app and an in-game settings menu. No Rosetta 2.
