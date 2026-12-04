@@ -44,7 +44,8 @@ Changes taken from other ports of bbport, with thanks (details and commits in th
   cache's range set without Boost.ICL, which corrupts itself with Apple's current libc++, from
   [**Adam Durham**](https://github.com/adurham)'s fix there (#162).
 - [**Supermedo/bloodborne_pc**](https://github.com/Supermedo/bloodborne_pc): trophy event
-  persistence and robustness fixes.
+  persistence and robustness fixes; which save slots the game still lists (the launcher hides characters
+  deleted in the game).
 - [**MaSieS4Fun/ARM_bloodborne_pc**](https://github.com/MaSieS4Fun/ARM_bloodborne_pc) and
   [**ducvd89/Bloodborne-Android**](https://github.com/ducvd89/Bloodborne-Android): the portable
   shader-resource walker for arm64; and the design the touch controls follow (Bloodborne-Android's
