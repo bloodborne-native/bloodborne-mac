@@ -26,8 +26,16 @@ compression):
 - Character motion vectors cost a few FPS with an upscaler.
 - The frame rate is uncapped by default; set a limit on the Graphics tab, or press **F3** for 30
   FPS while playing.
-- Only one Mac has been measured; results on other Macs are welcome in the
+- Results on other Macs are welcome in the
   [issues](https://github.com/bloodborne-native/bloodborne-mac/issues).
+
+## Players' results
+
+| Mac | Version | Settings | FPS |
+|---|---|---|---|
+| MacBook Pro, Apple M3 (10-core GPU), 8 GB, macOS 26.6 ([#24](https://github.com/bloodborne-native/bloodborne-mac/issues/24)) | 0.10.3, Metal | 1280x720, no upscaler, Low memory mode, model detail Lower, V-Sync on; chromatic aberration, depth of field, motion blur, SSAO and dynamic light shadows off | Median 84.9 (66.9–120) in Iosefka's Clinic and the Hunter's Dream; about 3.5 GB of GPU memory |
+
+Low memory mode makes Macs with 8 GB playable.
 
 ## Compile shaders ahead of time
 
