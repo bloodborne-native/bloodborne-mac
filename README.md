@@ -68,6 +68,10 @@
   request, compiled ahead of time for your Mac from your own copy (no Rosetta 2). The renderer
   reaches Metal directly.
 - **One app, nothing else to install:** download, open, choose your game folder, play.
+- **Plays on 8 and 16 GB Macs:** Low memory mode (Graphics, suggested on Home for 16 GB or
+  less) cuts the GPU's memory from about 8.4 GB to under 2.8 GB in Iosefka's Clinic, at the same
+  frame rate. A player's M3 with 8 GB reached a median of 84.9 FPS at 1280x720
+  ([Performance](docs/guide/performance.md#players-results)).
 - **A launcher** ([bloodborne-launcher](https://github.com/bloodborne-native/bloodborne-launcher)) with graphics, controls, game options, mods, patches and the game's log.
 - **Upscalers,** optional: Apple MetalFX with the Metal renderer; AMD FSR 3.1 and FSR 4.1.1 with
   the MoltenVK renderer.
@@ -85,6 +89,7 @@
 2. The first time, right-click the app and choose **Open** (the app is not signed with an Apple
    Developer ID).
 3. Choose your game folder and press **Play**.
+4. With 8 or 16 GB of memory, turn on **Low memory mode** (Graphics); Home suggests it.
 
 The [installation guide](docs/guide/installation.md) has the details.
 

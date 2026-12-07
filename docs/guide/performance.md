@@ -24,6 +24,9 @@ compression):
 - The Metal renderer's upscaler is MetalFX; FSR 3.1 and FSR 4.1.1 are offered with the MoltenVK
   renderer ([settings](settings.md)).
 - Character motion vectors cost a few FPS with an upscaler.
+- On a Mac with 8 or 16 GB, turn on **Low memory mode** (Graphics): the GPU keeps a fixed
+  budget of memory instead of all of the game's, at the same frame rate
+  ([settings](settings.md#recommended-settings)).
 - The frame rate is uncapped by default; set a limit on the Graphics tab, or press **F3** for 30
   FPS while playing.
 - Results on other Macs are welcome in the

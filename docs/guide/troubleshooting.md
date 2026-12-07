@@ -18,6 +18,13 @@ edition) are in [Game files](game-files.md#when-the-launcher-reports-a-problem).
 The first start compiles the game's shaders: a few minutes. It happens again after an update that
 changes the shader cache.
 
+## The game is slow, stutters or stops on a Mac with 8 or 16 GB
+
+Turn on **Low memory mode** (Graphics; Home suggests it on these Macs). It keeps the GPU's
+memory to a fixed budget: in Iosefka's Clinic on an M3 Pro, under 2.8 GB instead of about
+8.4 GB, at the same frame rate. On 8 GB, also lower the output resolution (1280x720) and close
+other apps ([Settings](settings.md#recommended-settings), [Performance](performance.md#players-results)).
+
 ## The game stops or crashes
 
 1. Look at the launcher's **Log** tab, or `~/Library/Application Support/bloodborne_mac/logs/last.log`.

@@ -4,7 +4,8 @@
 
 ## Requirements
 
-- A Mac with Apple Silicon (M1 or newer).
+- A Mac with Apple Silicon (M1 or newer). With 8 or 16 GB of memory, turn on
+  [Low memory mode](settings.md#recommended-settings) (Graphics) before playing; Home suggests it.
 - macOS 15 or newer (the minimum the app declares and is built for).
 - Your own decrypted dump of Bloodborne with the 1.09 update. See [Game files](game-files.md).
 
