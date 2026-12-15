@@ -2,8 +2,8 @@
 
 [← Documentation](README.md)
 
-This project is licensed under the **GNU GPL v2 or later** ([LICENSE](../LICENSE)), like the
-project it is based on.
+This project is licensed under the **GNU GPL v3 or later** ([LICENSE](../LICENSE)) since
+2026-12-15 (GPL-2.0-or-later before). Code taken from GPL-2.0-or-later projects (shadPS4, bbport up to 0.7 and others) keeps its notices; their "or later" terms let it be distributed under GPL-3.0.
 
 ## Based on
 
